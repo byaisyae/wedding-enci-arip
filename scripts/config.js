@@ -29,7 +29,7 @@ const C = {
       "Kp. Mekarharuman, RT 37/07, Desa Sindangasih, Kec. Cikatomas, Kab. Tasikmalaya",
     photo: "img/pria.jpg",
   },
-  date: "2026-12-20T09:00:00", // tanggal & jam mulai acara (Minggu, 20 Desember 2026)
+  date: "2026-12-26T09:00:00", // tanggal & jam mulai acara (Sabtu, 26 Desember 2026)
   // Identitas & teks undangan
   site: {
     title: "The Wedding of Enci & Arip", // judul tab browser
@@ -121,7 +121,7 @@ const C = {
       i: "img/s3.jpg",
     },
     {
-      d: "20 Desember 2026",
+      d: "26 Desember 2026",
       t: "Pernikahan",
       p: "Kami tidak mencari kesempurnaan, tapi saling melengkapi kekurangan. Setelah melewati ombak, badai, dan angin yang begitu kencang, sampailah kami di titik ini. Hari ini, 20 Desember 2026, bukan hanya awal dari lembaran baru, tetapi juga peneguh cinta yang ingin kami jaga selamanya dalam ikatan pernikahan. Dan inilah janji kami untuk hari ini dan selamanya.",
       i: "img/s4.jpg",
